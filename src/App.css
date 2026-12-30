@@ -1,0 +1,75 @@
+.todoCard{
+  border-left: 4px solid black;
+  margin :5px;
+  padding: 5px 10px;
+  position: relative;
+  box-shadow: 0  0 5px 1px rgb(190, 188, 188);
+}
+
+.priority{
+  position: absolute;
+  top:5px;
+  right: 5px;
+font-size: 10px;
+background-color: black;
+color: white;
+padding: 5px 10px;
+border-radius: 10px;
+}
+
+.todotem{
+font-size: 10px;
+}
+
+.category-icon{
+  display: flex;
+  margin: 0px;
+  padding: 0px;
+  justify-content: space-between;
+}
+
+.input-todo{
+  display:block;
+
+}
+
+.input-priority{
+ font-size: 20px;
+ margin-right: 14px;
+ width: 120px;
+ margin-left: 10px;
+
+}
+
+.input-category{
+ font-size: 20px;
+ width: 130px;
+ margin-top: 14px;
+}
+
+.btn-add{
+  font-size: 20px;
+  padding:2px 20px;
+  width: 100px;
+  margin-top: 10px;
+}
+
+.add-todo{
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: aliceblue;
+  padding-bottom: 10px ;
+  padding-top: 10px;
+}
+.add-todo{
+  position:fixed;
+  bottom:0px;
+  width: 100%;
+}
+
+.todo-list {
+  color: tomato;
+  height: 220px;
+}
