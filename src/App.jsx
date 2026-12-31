@@ -65,7 +65,7 @@ async function addItem() {
                   <CircleCheckBig style={{color :"green"}} />  ) : (
                 <Circle onClick={() =>{markToItemsAsDone (todoItem)}} />
       )}
-              </span>
+          </span>
             </div>
             </div>
         );
